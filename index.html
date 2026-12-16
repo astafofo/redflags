@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3efe7">
+  <title>Red Flags — pause before you click</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="#"><span class="brand-mark">!</span> red flags <small>THE SAFER-INBOX GAME</small></a><span class="privacy"><i></i> No data collected</span></header>
+  <main>
+    <section class="welcome" id="welcome">
+      <p class="eyebrow">A FIVE-MINUTE PRACTICE</p>
+      <h1>Pause.<br><em>Then decide.</em></h1>
+      <p class="lead">Some messages deserve a second look. Can you spot the clues before taking action?</p>
+      <div class="welcome-bottom"><span>5 fictional scenarios <b>·</b> No real links or requests</span><button id="start" class="primary" type="button">Start the quiz <span>→</span></button></div>
+    </section>
+    <section class="quiz" id="quiz" hidden aria-live="polite">
+      <div class="quiz-top"><span id="question-number">QUESTION 1 / 5</span><span id="score">0 correct</span></div>
+      <div class="progress"><span id="progress-bar"></span></div>
+      <p id="scenario-tag" class="scenario-tag"></p>
+      <article class="message-card"><div class="message-label"><span class="sender-dot"></span><span>FICTIONAL MESSAGE</span><span class="message-time">just now</span></div><p id="scenario"></p></article>
+      <h2>What is the safest next step?</h2>
+      <div id="options" class="options"></div>
+      <div id="explanation" class="explanation" hidden></div>
+      <button id="next" class="primary next" type="button" disabled>Check answer <span>→</span></button>
+    </section>
+    <section id="result" class="result" hidden>
+      <p class="eyebrow">THAT'S A WRAP</p><h1 id="result-title"></h1><p id="result-copy"></p>
+      <div class="score-card"><span>Your score</span><strong id="final-score"></strong><small>These practice scenarios are fictional. Real messages can be more nuanced.</small></div>
+      <button id="restart" class="primary" type="button">Try again <span>↻</span></button>
+    </section>
+  </main>
+  <footer><span>Security is a habit, not a perfect score.</span><span>Educational use · Fictional examples</span></footer>
+</body>
+</html>

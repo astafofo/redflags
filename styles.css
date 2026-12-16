@@ -1,0 +1,35 @@
+:root{--paper:#f3efe7;--ink:#242a27;--muted:#737a72;--red:#b34f39;--line:#ddd7cb;--white:#fffdf8;--green:#4d7054}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:"Segoe UI",Arial,sans-serif}
+header{height:72px;padding:0 clamp(22px,7vw,100px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{color:var(--ink);font-family:Georgia,serif;font-weight:700;font-size:18px;text-decoration:none}.brand-mark{display:inline-grid;place-items:center;width:25px;height:25px;border:1.5px solid var(--red);border-radius:50%;color:var(--red);font:700 14px Arial;margin-right:8px}.brand small{display:block;margin-left:37px;font:9px "Courier New",monospace;letter-spacing:.14em;color:var(--muted)}
+.privacy{font:10px "Courier New",monospace;color:var(--muted)}.privacy i{display:inline-block;width:7px;height:7px;background:#729375;border-radius:50%;margin-right:7px}
+main{max-width:760px;margin:0 auto;padding:0 24px;min-height:calc(100vh - 128px)}
+.welcome{padding:clamp(58px,10vh,120px) 0}
+.eyebrow{font:10px "Courier New",monospace;letter-spacing:.18em;color:var(--red)}
+h1{font:500 clamp(54px,9vw,92px)/.98 Georgia,serif;letter-spacing:-.055em;margin:22px 0}
+h1 em{color:var(--red);font-weight:500}
+.lead{max-width:440px;font:16px/1.65 Georgia,serif;color:#62675f}
+.welcome-bottom{margin-top:54px;padding-top:20px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;color:var(--muted);font:10px "Courier New",monospace}.welcome-bottom b{color:var(--red);padding:0 5px}
+.primary{border:0;border-radius:3px;background:var(--ink);color:#fffdf8;padding:14px 18px;font:600 12px "Segoe UI",sans-serif;cursor:pointer;transition:background .15s,transform .15s}
+.primary:hover:not(:disabled){background:var(--red);transform:translateY(-1px)}.primary:disabled{opacity:.5;cursor:not-allowed}.primary span{margin-left:15px;color:#edb3a5}
+.quiz{padding:45px 0 65px}.quiz-top{display:flex;justify-content:space-between;font:10px "Courier New",monospace;letter-spacing:.08em;color:var(--muted)}
+.progress{height:3px;background:#e2ddd2;margin:13px 0 35px}.progress span{display:block;height:100%;width:0;background:var(--red);transition:width .3s ease}
+.scenario-tag{font:10px "Courier New",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.message-card{padding:18px 20px;background:var(--white);border:1px solid var(--line);border-radius:5px;box-shadow:0 8px 25px #342f2510}
+.message-label{display:flex;align-items:center;gap:8px;color:var(--muted);font:9px "Courier New",monospace;letter-spacing:.08em}
+.sender-dot{width:7px;height:7px;border-radius:50%;background:#c28656}.message-time{margin-left:auto}
+.message-card p{font:17px/1.6 Georgia,serif;margin:17px 0 5px}
+.quiz h2{font:500 19px Georgia,serif;margin:31px 0 15px}
+.options{display:grid;gap:9px}.option{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;padding:14px;background:#faf8f2;border:1px solid var(--line);border-radius:4px;color:var(--ink);font:13px/1.45 "Segoe UI",sans-serif;cursor:pointer}
+.option:hover:not(:disabled){border-color:#ac9c87;background:#fffdf8}.option .letter{flex:0 0 23px;width:23px;height:23px;border:1px solid #d5ccbd;border-radius:50%;display:grid;place-items:center;font:10px "Courier New",monospace;color:var(--muted)}
+.option.selected{border-color:#777c70;background:#eeece3}.option.correct{border-color:#739478;background:#eef3eb}.option.incorrect{border-color:#c77a68;background:#f8eeeb}.option:disabled{cursor:default}
+.explanation{margin-top:14px;padding:15px 17px;border-left:3px solid var(--green);background:#e8eee5;font:12px/1.6 "Segoe UI",sans-serif;color:#414c40}
+.next{margin-top:17px;min-width:155px}
+.result{padding:80px 0;text-align:center}.result h1{font-size:clamp(44px,7vw,70px)}.result>p:not(.eyebrow){color:var(--muted);font-size:14px}
+.score-card{margin:30px auto;padding:20px;max-width:360px;background:var(--white);border:1px solid var(--line);display:grid;gap:8px}
+.score-card span{font:10px "Courier New",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.score-card strong{font:50px Georgia,serif;color:var(--red)}.score-card small{font-size:11px;color:var(--muted);line-height:1.5}
+footer{border-top:1px solid var(--line);max-width:760px;margin:auto;padding:17px 24px 24px;display:flex;justify-content:space-between;gap:10px;font:9px "Courier New",monospace;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:560px){header{padding:0 18px}.privacy{font-size:9px}main{padding:0 20px}.welcome-bottom{align-items:flex-start;flex-direction:column}.quiz{padding-top:32px}.message-card p{font-size:15px}footer{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
